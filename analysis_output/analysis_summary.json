@@ -1,0 +1,43 @@
+{
+  "data_shape": [
+    42722,
+    40
+  ],
+  "resolved_columns": {
+    "大类名称": "大类名称",
+    "小类名称": "小类名称",
+    "商品类型": "商品类型",
+    "商品单价": "商品单价",
+    "销售数量": "销售数量",
+    "客单量": "客单量",
+    "是否促销": "是否促销",
+    "销售金额": "销售金额",
+    "规格": "规格型号"
+  },
+  "xgboost_metrics": {
+    "accuracy": 0.8379169104739613,
+    "precision": 0.48203842940685043,
+    "recall": 0.8883756735950731,
+    "f1": 0.6249661521797997,
+    "roc_auc": 0.9427325463418323,
+    "train_positive_samples": 5194,
+    "train_negative_samples": 28983,
+    "scale_pos_weight": 5.58009241432422
+  },
+  "t_test": {
+    "matched_sample_size": 18817,
+    "promo_n": 5732,
+    "nonpromo_n": 13085,
+    "promo_mean_sales": 19.78468771807397,
+    "nonpromo_mean_sales": 10.57092930836836,
+    "t_statistic": 29.778502384064637,
+    "p_value": 3.1210108054546975e-184,
+    "cohen_d": 0.5743347418916726
+  },
+  "logistic_regression_uplift": {
+    "high_sales_threshold_median": 7.9,
+    "promotion_coef": 0.20020250732425005,
+    "promotion_odds_ratio": 1.221650126210632,
+    "promotion_contribution_rate_pct": 22.165012621063205
+  }
+}

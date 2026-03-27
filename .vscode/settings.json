@@ -1,0 +1,12 @@
+{
+    "python.defaultInterpreterPath": "g:\\anaconda\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "python-envs.pythonProjects": [
+        {
+            "path": ".",
+            "envManager": "ms-python.python:conda",
+            "packageManager": "ms-python.python:conda"
+        }
+    ],
+    "python.analysis.typeCheckingMode": "basic"
+}
